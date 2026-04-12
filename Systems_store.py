@@ -50,7 +50,7 @@ def listar_produtos():
     print("\nProdutos disponíveis:")
     for produto in produtos:
         print(26 * "-")
-        print(f"Nome: {produto['nome']}, Código: {produto['codigo']},\nPreço: R${produto['preco']:.2f}, Estoque: {produto['estoque']} {5 * '|'}" )
+        print(f"Nome: {produto['nome']},\nCódigo: {produto['codigo']},\nPreço: R${produto['preco']:.2f}, Estoque: {produto['estoque']} {5 * '|'}" )
 
 # Função para comprar um produto
 def comprar_produto():
